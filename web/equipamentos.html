@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Techman - Equipamentos</title>
+  <link rel="stylesheet" href="styles/sequipamentos.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logotipo.png" alt="Techman Logo" class="logo">
+    <nav>
+      <button id="novoEquipBtn" class="admin-only">Novo equipamento</button>
+      <button id="sairBtn">Sair</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="equipamentosContainer" class="equipamentos-container"></div>
+  </main>
+
+  <!-- Modal Comentários -->
+  <div id="modalComentarios" class="modal hidden">
+    <div class="modal-content">
+      <h2>Comentários</h2>
+      <ul id="comentariosList"></ul>
+      <textarea id="novoComentario" placeholder="Digite seu comentário"></textarea>
+      <button id="adicionarComentarioBtn">Cadastrar</button>
+      <button id="fecharComentariosBtn">Fechar</button>
+    </div>
+  </div>
+
+  <!-- Modal Cadastro Equipamento -->
+  <div id="modalCadastro" class="modal hidden">
+    <div class="modal-content">
+      <h2>Novo Equipamento</h2>
+      <input type="text" id="equipNome" placeholder="Nome do equipamento">
+      <input type="text" id="equipImagem" placeholder="URL da imagem">
+      <textarea id="equipDescricao" placeholder="Descrição do equipamento"></textarea>
+      <label><input type="checkbox" id="equipAtivo"> Ativo</label>
+      <button id="cadastrarEquipBtn">Cadastrar</button>
+      <button id="fecharCadastroBtn">Fechar</button>
+    </div>
+  </div>
+
+  <script src="scripts/equipamentos.js"></script>
+</body>
+</html>

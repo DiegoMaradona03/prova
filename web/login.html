@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techman — Login</title>
+  <link rel="stylesheet" href="styles/login.css">
+</head>
+<body>
+
+  <div class="card">
+    <header class="card-header">
+      <img src="assets/logotipo.png" alt="Techman" class="logo">
+    </header>
+
+    <section class="login-area" aria-labelledby="titulo-login">
+      <h1 id="titulo-login" class="titulo">Techman</h1>
+
+      <div class="feedback-wrap" aria-hidden="false">
+        <div id="feedback" class="feedback" aria-live="polite">______</div>
+        <div id="error" class="error" role="status" aria-live="assertive"></div>
+      </div>
+
+      <div class="keyboard" role="application" aria-label="Teclado numérico">
+        <!-- row 1 -->
+        <button class="key" data-val="1" aria-label="1">1</button>
+        <button class="key" data-val="2" aria-label="2">2</button>
+        <button class="key" data-val="3" aria-label="3">3</button>
+
+        <!-- row 2 -->
+        <button class="key" data-val="4" aria-label="4">4</button>
+        <button class="key" data-val="5" aria-label="5">5</button>
+        <button class="key" data-val="6" aria-label="6">6</button>
+
+        <!-- row 3 -->
+        <button class="key" data-val="7" aria-label="7">7</button>
+        <button class="key" data-val="8" aria-label="8">8</button>
+        <button class="key" data-val="9" aria-label="9">9</button>
+
+        <!-- row 4: C 0 Enter -->
+        <button class="key key-clear" data-val="C" aria-label="Limpar">C</button>
+        <button class="key" data-val="0" aria-label="0">0</button>
+        <button id="enter" class="key key-enter" aria-label="Entrar" disabled>↵</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="scripts/login.js"></script>
+</body>
+</html>
